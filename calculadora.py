@@ -1,0 +1,1 @@
+'''Nosso projeto de Calculadora em Python'''
